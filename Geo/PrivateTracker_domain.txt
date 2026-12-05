@@ -504,7 +504,6 @@ DOMAIN-SUFFIX,blackcats-games.net
 DOMAIN-SUFFIX,blackz.ro
 DOMAIN-SUFFIX,blokas.io
 DOMAIN-SUFFIX,bluebird-hd.org
-DOMAIN-SUFFIX,blutopia.cc
 DOMAIN-SUFFIX,blutopia.xyz
 DOMAIN-SUFFIX,bms-hosxp.com
 DOMAIN-SUFFIX,bobbialbano.com

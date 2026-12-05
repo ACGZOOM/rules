@@ -1,6 +1,6 @@
 # MRS Ruleset Links (Always Latest)
 
-Generated at: 2026-12-04 01:31:58+00:00
+Generated at: 2026-12-05 03:22:58+00:00
 
 ```yaml
 - RULE-SET,fakeip-filter_domain,⚡ 绕过
