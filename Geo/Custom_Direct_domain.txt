@@ -22,3 +22,4 @@ DOMAIN-SUFFIX,metaglide.org
 DOMAIN-SUFFIX,nxonearth.com
 DOMAIN-SUFFIX,y-too.com
 DOMAIN-SUFFIX,embyvip.org
+DOMAIN-SUFFIX,goofish.com
